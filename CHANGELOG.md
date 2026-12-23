@@ -7,7 +7,7 @@ All notable changes to `WP Plugin Loader` will be documented in this file.
 ### Changed
 
 - The minimum PHP version is now 8.4.
-- CI tests PHP 8.4 and 8.5.
+- CI tests PHP 8.4, 8.5 and 8.6.
 
 ## 1.0.1
 
