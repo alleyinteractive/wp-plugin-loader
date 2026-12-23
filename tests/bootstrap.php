@@ -14,5 +14,5 @@
 	->install_plugin( 'co-authors-plus' )
 	->install_plugin( 'shortcake', 'https://github.com/wp-shortcake/shortcake/archive/refs/tags/v0.7.4.zip' )
 	->install_plugin( 'wordpress-fieldmanager', 'https://github.com/alleyinteractive/wordpress-fieldmanager/archive/refs/tags/v1.6.1.zip' )
-	->install_plugin( 'wp-modified-date-control', 'https://github.com/alleyinteractive/wp-modified-date-control/archive/refs/tags/v1.0.0.zip' )
+	->install_plugin( 'wp-modified-date-control', 'https://github.com/alleyinteractive/wp-modified-date-control/archive/refs/tags/v1.1.1.zip' )
 	->install();
