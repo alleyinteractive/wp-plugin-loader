@@ -2,7 +2,7 @@
 
 All notable changes to `WP Plugin Loader` will be documented in this file.
 
-## Unreleased
+## 2.0.0
 
 ### Changed
 
